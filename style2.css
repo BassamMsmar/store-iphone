@@ -1,0 +1,31 @@
+body {
+    background-color: lightblue;
+}
+
+
+.product {
+    border: 4px rgb(69, 158, 66) solid;
+    margin: 20px;
+    padding: 20px;
+    box-shadow: 5px 5px 30px rgb(1, 1, 1);
+}
+
+.orders {
+    border: 2px black solid;
+    margin: 20px;
+    padding: 20px;
+
+}
+
+h1 {
+    color: blueviolet;
+    text-shadow: 2px 2px rgb(3, 1, 1);
+}
+
+.price {
+    color: rgb(1, 1, 1);
+}
+
+.description {
+    color: rgb(58, 33, 223);
+}
